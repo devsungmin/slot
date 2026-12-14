@@ -18,7 +18,7 @@ Google 캘린더 기반 약속 잡기 서비스. 호스트(나)의 캘린더에�
 | 영역        | 스택                                                            |
 | ----------- | --------------------------------------------------------------- |
 | 프론트엔드  | React 18 + Vite + TypeScript (`apps/web`)                       |
-| 백엔드      | NestJS 10 + TypeScript (`apps/api`)                             |
+| 백엔드      | NestJS 11 + TypeScript (`apps/api`)                             |
 | 공통 타입   | `@slot/shared` (`packages/shared`) — 프론트/백 공유 도메인 타입 |
 | 캘린더 연동 | `googleapis` (Google Calendar API) — Mock ↔ 실연동 env로 전환   |
 | 패키지 관리 | npm workspaces (모노레포)                                       |
