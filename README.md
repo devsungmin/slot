@@ -18,7 +18,7 @@
 | 영역        | 스택                                                            |
 | ----------- | --------------------------------------------------------------- |
 | 프론트엔드  | React 18 + Vite + TypeScript (`apps/web`)                       |
-| 백엔드      | NestJS 10 + TypeScript (`apps/api`)                             |
+| 백엔드      | NestJS 11 + TypeScript (`apps/api`)                             |
 | 공통 타입   | `@slot/shared` (`packages/shared`) — 프론트/백 공유 도메인 타입 |
 | 캘린더 연동 | `googleapis` (Google Calendar API)                              |
 | 패키지 관리 | npm workspaces (모노레포)                                       |
